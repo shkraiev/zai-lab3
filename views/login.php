@@ -34,8 +34,7 @@
             <strong>Test Accounts:</strong><br>
             admin@example.com / password123<br>
             user1@example.com / password123<br><br>
-            <strong>Note:</strong> This form is designed to test SQL injection resistance. 
-            All inputs are filtered and queries use prepared statements.
+        
         </div>
     </div>
 </body>

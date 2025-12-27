@@ -37,9 +37,7 @@
             <button type="submit">Verify & Login</button>
         </form>
         
-        <div class="info">
-            <strong>Note:</strong> Token expires in 15 minutes.
-        </div>
+        
     </div>
 </body>
 </html>
