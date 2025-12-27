@@ -1,0 +1,28 @@
+# Storage files (auto-generated)
+storage/*.json
+storage/*.log
+storage/database.sqlite
+storage/database.sqlite-journal
+
+# Composer
+/vendor/
+composer.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+
